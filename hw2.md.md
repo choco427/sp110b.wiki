@@ -33,9 +33,9 @@ int compile(int fd) {
 ./c6.exe dowhile.c
 11
 exit(0) cycle = 195
-```
 
-```
+
+
 ./c6.exe -s dowhile.c
 1: #include <stdio.h>
 2:
